@@ -7,11 +7,11 @@ require (
 	github.com/bwmarrin/discordgo v0.29.0
 	github.com/joho/godotenv v1.5.1
 	github.com/kelseyhightower/envconfig v1.4.0
-	github.com/newrelic/go-agent/v3 v3.45.0
+	github.com/newrelic/go-agent/v3 v3.46.0
 	github.com/rl404/fairy v0.27.1
 	github.com/rl404/verniy v0.3.5
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
@@ -37,6 +37,8 @@ require (
 	github.com/segmentio/go-camelcase v0.0.0-20160726192923-7085f1e3c734 // indirect
 	github.com/segmentio/go-snakecase v1.2.0 // indirect
 	github.com/spf13/pflag v1.0.9 // indirect
+	go.opentelemetry.io/otel v1.47.0 // indirect
+	go.opentelemetry.io/otel/log v1.47.0 // indirect
 	go.uber.org/atomic v1.11.0 // indirect
 	golang.org/x/crypto v0.55.0 // indirect
 	golang.org/x/net v0.58.0 // indirect
