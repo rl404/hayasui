@@ -7,7 +7,7 @@ WORKDIR /hayasui/cmd/hayasui
 RUN CGO_ENABLED=0 go build -mod=vendor -ldflags="-s -w" -o hayasui
 
 # New stage from scratch
-FROM alpine:3.25.0
+FROM alpine:3.25.1
 LABEL stage="hayasui_binary"
 RUN adduser -D -u 10001 hayasui
 COPY --from=go_builder /hayasui/cmd/hayasui/hayasui /usr/local/bin/hayasui
